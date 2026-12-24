@@ -1,6 +1,6 @@
 # Garima Arora — Academic website
 
-A responsive personal website for meteorites, planetary science and analytical instrumentation. Content is based on the supplied biodata. The PhD is ongoing; 2029 is the expected completion year.
+A responsive personal website for meteorites, planetary science and analytical instrumentation. Content is based on the supplied biodata and 2026 work report. Profile photograph supplied by Garima Arora.
 
 ## Edit
 
